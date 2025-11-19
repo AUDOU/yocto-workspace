@@ -25,15 +25,17 @@ DEPENDS += "libgpiod (<2.0)"
 do_configure () {
 	# Specify any needed configure commands here
 	:
+        
 }
 
 do_compile () {
 	# You will almost certainly need to add additional arguments here
-	oe_runmake
+	oe_runmake 
 }
 
 do_install () {
 	# This is a guess; additional arguments may be required
-	oe_runmake install
+        oe_runmake install INSTALL_DIR=${D}
+        
 }
 
