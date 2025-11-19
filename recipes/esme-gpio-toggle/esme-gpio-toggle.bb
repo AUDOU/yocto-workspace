@@ -18,6 +18,14 @@ SRC_URI = ""
 inherit pkgconfig
 
 DEPENDS += "libgpiod (<2.0)"
+
+# Ajouter la classe update-rc.d
+inherit update-rc.d
+
+# Nom du script d'init et options
+INITSCRIPT_NAME = "esme-gpio-toggle"
+INITSCRIPT_PARAMS = "defaults 99"
+
 # NOTE: this is a Makefile-only piece of software, so we cannot generate much of the
 # recipe automatically - you will need to examine the Makefile yourself and ensure
 # that the appropriate arguments are passed in.
