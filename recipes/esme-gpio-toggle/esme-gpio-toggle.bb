@@ -13,7 +13,7 @@ LICENSE = "CLOSED"
 LIC_FILES_CHKSUM = ""
 
 # No information for SRC_URI yet (only an external source tree was specified)
-SRC_URI = ""
+SRC_URI = "git://github.com/AUDOU/yocto-toggle.git;protocol=https;branch=master"
 
 inherit pkgconfig
 
